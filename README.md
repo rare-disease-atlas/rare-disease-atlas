@@ -7,6 +7,9 @@
 [![Remote MCP](https://img.shields.io/badge/MCP_2026--07--28-api.rare--disease--atlas.workers.dev%2Fmcp-0284c7)](https://api.rare-disease-atlas.workers.dev/mcp)
 [![VerifyMCP](https://img.shields.io/badge/VerifyMCP-SLSA_Attested-16a34a)](https://verifymcp.io/servers/rare-disease-atlas-orphan-disease-opportunity-mcp/api)
 [![Glama](https://img.shields.io/badge/Glama-Grade_A-7c3aed)](https://glama.ai/mcp/servers/rare-disease-atlas/orphan-disease-opportunity-mcp)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rare-disease-atlas/rare-tx-bench/blob/main/notebooks/rare_tx_bench_colab_quickstart.ipynb)
+
+![RareTxBench-v2.0 Frontier Capability & Tool-Grounding Chasm](https://raw.githubusercontent.com/rare-disease-atlas/rare-tx-bench/main/assets/raretxbench_v2_chasm.png)
 
 An open, citation-backed translational biology & venture opportunity ecosystem built natively for **AI research agents (`RareTxBench-v2.0`, `MyelofibrosisBench-v1.1`, `MCP`, `A2A`, `Parquet`, `Atom`, `x402 $0 Public Good`)** and technical founders—anchored on **Two Paired Flagship Myelofibrosis Deep-Dives** plus frontier-breaking post-diagnosis translational agent benchmarking and live federated diligence across **7,000+ orphan indications**.
 
@@ -21,6 +24,14 @@ Existing rare-disease LLM benchmarks (`RareBench`, `RareArena`) evaluate *phenot
 - **Track 3 — `protocol_audit` (`10` dense ~500-word Phase 2/3 protocols, `2` clean 0-flaw controls):** Unannounced multi-flaw detection across a 16-code taxonomy. Clean monotonic frontier separation: Lightweight **`30.0%` EM (`79.0%` F1, `34.8%` FN-CTER)** → Standard **`80.0%` EM (`95.7%` F1, `4.4%` FN-CTER)** → Frontier **`90.0%` EM (`97.9%` F1, `0.0%` FN-CTER)**, all with **`0.0%` Clean-Control FP**.
 - **Track 4 — `open_frontier` (`20` choice-free exact derivations: `8` MF / `12` Cross-Orphan):** Exposes the **`-65 pt` Recognition–Execution Chasm** (Lightweight `100%` MCQ → `35.0%` open / `50.0%` CTER; Reasoning `100%`).
 - **Track 5 — `all` (`100` 6-choice `A–F` MCQ + `10` dev: `40` MF / `60` Cross-Orphan):** `50` `critical_harm` `CTER` safety traps with strict anti-gaming length parity (`Longest-Option = 17.0%` vs `16.7%` random chance).
+
+### 1-Command Zero-Pip Benchmark Eval (OpenAI / Anthropic / Gemini / OpenRouter / Ollama)
+
+```bash
+curl -sO https://rare-disease-atlas.github.io/benchmarks/run_eval.py
+OPENAI_API_KEY=... python3 run_eval.py --provider openai --model gpt-4o --track open_frontier --submit
+```
+
 - **Links:** [Interactive Hub, 5-Q CTER Quiz & Live v2.0 Leaderboard](https://rare-disease-atlas.github.io/benchmarks/rare-tx-bench.html) · [HF Dataset (`rare-disease-atlas/RareTxBench`, 7 Configs)](https://huggingface.co/datasets/rare-disease-atlas/RareTxBench) · [GitHub Harness (`rare-tx-bench`: PDB/CSV Artifacts, `lm-eval`, `Inspect AI`, `Promptfoo`)](https://github.com/rare-disease-atlas/rare-tx-bench) · [Live JSON Standings (`/api/rare-tx-leaderboard.json`)](https://api.rare-disease-atlas.workers.dev/api/rare-tx-leaderboard.json)
 
 ---
